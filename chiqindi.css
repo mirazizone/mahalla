@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0 auto;
+}
+.container{
+    max-width: 1700px;
+}
+.category {
+    width: 450px;
+    height: 500px;
+    border: 1px solid black;
+    margin-top: 90px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.473);
+    flex-direction: column;
+}
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:10px;
+    margin-bottom:20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.upload-box{
+    border:2px dashed #ccc;
+    border-radius:15px;
+    width:425px;
+    height: 60px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+textarea{
+    width:410px;
+    margin-top:15px;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    resize:none;
+}
+.location{
+    margin-top:10px;
+    font-size:14px;
+    color:#666;
+}
+button{
+    width:425px;
+    height: 60px;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:#4e73df;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2e59d9;
+}
+
+
+@media only screen and (max-width: 480px){
+    .category {
+        width: 350px;
+        height: 580px;
+        margin-top: 60px;
+    }    
+    .upload-box{
+        width: 320px;
+        height: 50px;
+    }
+    textarea{
+        width: 300px;
+        height: 100px;
+    }   
+        .category button {
+        width: 300px;
+        height: 50px;
+    }
+}
